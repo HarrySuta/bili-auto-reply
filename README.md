@@ -2,7 +2,7 @@
 
 开启 B 站关键词自动回复开关（`keys_reply`）。该开关的服务端接口可用，但客户端界面未提供入口，脚本直接调用接口完成设置。
 
-免配置 Python 环境：[Releases](https://github.com/HarrySuta/Bili-Aumess/releases) 提供打包好的可执行文件。
+免配置 Python 环境：[Releases](https://github.com/HarrySuta/bili-auto-reply/releases) 提供打包好的可执行文件。
 
 ## 原理
 
